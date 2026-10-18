@@ -3,7 +3,6 @@
 Turning real-world problems into data-driven and AI-powered solutions.
 
 - 🧠 Special focus: Machine Learning, User Behavior Analysis, LLMs, and Automation  
-- 💼 Open to remote or relocation opportunities (EU/US)  
 - 🔧 Always building tools with real business and societal impact
 
 ---
